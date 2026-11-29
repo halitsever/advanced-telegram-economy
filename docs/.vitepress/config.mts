@@ -103,10 +103,13 @@ export default defineConfig({
     ];
   },
   markdown: {
-    /** Semrush counts the zero-width space in heading permalinks as an empty anchor; aria-label already names the link. */
+    /** Semrush ignores aria-label on an empty link, so heading permalinks carry their label as visually hidden text. */
     config: (md) => {
       const html = md.renderer.rules.html_inline!;
-      md.renderer.rules.html_inline = (tokens, i, ...rest) => (tokens[i].meta?.isPermalinkSymbol ? "" : html(tokens, i, ...rest));
+      md.renderer.rules.html_inline = (tokens, i, ...rest) =>
+        tokens[i].meta?.isPermalinkSymbol
+          ? `<span class="visually-hidden">${md.utils.escapeHtml(tokens[i - 1].attrGet("aria-label") ?? "")}</span>`
+          : html(tokens, i, ...rest);
     },
   },
 
