@@ -103,12 +103,12 @@ export default defineConfig({
     ];
   },
   markdown: {
-    /** Semrush ignores aria-label on an empty link, so heading permalinks carry their label as visually hidden text. */
+    /** Semrush flags a link with neither text nor a child element, so permalinks get an empty icon span; aria-label names them. */
     config: (md) => {
       const html = md.renderer.rules.html_inline!;
       md.renderer.rules.html_inline = (tokens, i, ...rest) =>
         tokens[i].meta?.isPermalinkSymbol
-          ? `<span class="visually-hidden">${md.utils.escapeHtml(tokens[i - 1].attrGet("aria-label") ?? "")}</span>`
+          ? '<span class="anchor-icon"></span>'
           : html(tokens, i, ...rest);
     },
   },
