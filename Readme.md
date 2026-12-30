@@ -1,7 +1,5 @@
 <p align="center" class="logo-section">
-<img src="https://github.com/halitsever/advanced-telegram-economy/blob/main/src/assets/bot-logo.png?raw=true" height="80" width="80" alt="Advanced Telegram Economy bot logo"/>
-</br>
-<img src="https://halitsever-api.vercel.app/api/repo-title?title=Advanced%20Telegram%20Economy">
+<img src="assets/readme-banner.webp" width="100%" alt="Advanced Telegram Economy: self-hosted Telegram game bot"/>
 
 <p align="center">
 Self-hosted Telegram economy bot for Node.js, built with Telegraf (telegraf.js). Salaries, a central bank, a market, gambling and rankings for your Telegram chats, in English or Turkish.<br>
