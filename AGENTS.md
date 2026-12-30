@@ -27,5 +27,5 @@ Advanced Telegram Economy is a self-hosted Telegram economy bot (Telegraf, TypeO
 - Commit subjects use Conventional Commits, in English, with no body and no trailer. Older history has emoji in subjects; new commits do not.
 - Work on a branch and open a pull request. The owner merges.
 - New text has no emoji. Code comments are short, one line where possible, and explain why.
-- README (`Readme.md`) follows the owner's template. Images served from `halitsever-api.vercel.app` stay byte-for-byte; only the `title=` value of `api/repo-title` and the link around `api/issue` may be corrected.
+- README (`Readme.md`) follows the owner's template. Images served from `halitsever-api.vercel.app` stay byte-for-byte; only the link around `api/issue` may be corrected. `assets/readme-banner.webp` replaces the template's icon and `api/repo-title` image, so don't add them back.
 - Version bumps and image releases are done by the owner.
