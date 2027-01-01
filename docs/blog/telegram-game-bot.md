@@ -100,7 +100,7 @@ In data.sqlite in the directory the bot is started from, through TypeORM. Back u
 
 ## Related posts
 
-- [Make a Telegram bot in Node.js with Telegraf, step by step](/blog/how-to-make-a-telegram-bot)
+- [How to make a Telegram bot: pick a job, copy the code, run it](/blog/how-to-make-a-telegram-bot)
 - [Telegram Bot API sendMessage, explained with Node.js examples](/blog/telegram-bot-api-sendmessage)
 - [What a Telegram bot is and how it works](/blog/what-is-a-telegram-bot)
 - [A self-hosted anti-spam filter for Telegram groups, in Node.js](/blog/telegram-anti-spam-bot)

@@ -101,7 +101,7 @@ Long polling. It calls bot.launch() without webhook options, so Telegraf deletes
 
 ## Related posts
 
-- [Make a Telegram bot in Node.js with Telegraf, step by step](/blog/how-to-make-a-telegram-bot)
+- [How to make a Telegram bot: pick a job, copy the code, run it](/blog/how-to-make-a-telegram-bot)
 - [Why a Telegram bot does not respond, and how to fix it](/blog/telegram-bot-not-responding)
 - [Serverless Telegram bots: what works and what does not](/blog/serverless-telegram-bot)
 - [All posts](/blog/)

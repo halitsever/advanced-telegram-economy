@@ -109,7 +109,7 @@ Yes. setMyCommands takes a scope, such as all group chats or the administrators 
 
 ## Related posts
 
-- [Make a Telegram bot in Node.js with Telegraf, step by step](/blog/how-to-make-a-telegram-bot)
+- [How to make a Telegram bot: pick a job, copy the code, run it](/blog/how-to-make-a-telegram-bot)
 - [Finding a Telegram chat ID for private chats, groups and channels](/blog/telegram-chat-id)
 - [How a Telegram game bot runs an economy inside a group](/blog/telegram-game-bot)
 - [All posts](/blog/)

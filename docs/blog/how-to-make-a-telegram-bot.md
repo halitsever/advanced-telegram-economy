@@ -1,9 +1,10 @@
 ---
-title: "How to Make a Telegram Bot with Node.js"
+title: "How to Make a Telegram Bot: Ready Code, Node.js or Python"
 titleTemplate: false
-description: "Make a Telegram bot with Node.js and Telegraf: get a token from BotFather, answer commands, store data in SQLite, then run it in a group. Real code included."
-headline: "Make a Telegram bot in Node.js with Telegraf, step by step"
+description: "Pick Node.js or Python and what your Telegram bot should do, then copy a bot that runs. Commands, auto-replies, notifications or link removal, without packages."
+headline: "How to make a Telegram bot: pick a job, copy the code, run it"
 date: "2026-11-28"
+updated: "2027-01-01"
 keyword: "how to make telegram bot"
 faq:
   [
@@ -16,21 +17,45 @@ faq:
       "a": "This guide uses Telegraf, the library Advanced Telegram Economy is built on (version 4.16). It wraps every Bot API method and adds commands, sessions and scenes. You can also call the HTTPS API directly with fetch.",
     },
     {
+      "q": "Can I make a Telegram bot in Python?",
+      "a": "Yes. Choose Python in the code builder on this page. The program uses only what comes with Python 3, so there is nothing to install. Libraries such as python-telegram-bot help once the bot grows.",
+    },
+    {
+      "q": "How do I keep a Telegram bot running?",
+      "a": "Run it on a machine that stays on, such as a small server, and let systemd or Docker start it again after a crash or a reboot. When the program stops, the bot stops answering. Telegram keeps waiting updates for up to 24 hours.",
+    },
+    {
       "q": "Is it free to make a Telegram bot?",
       "a": "Creating a bot with BotFather and using the Bot API costs nothing. You only pay for wherever you host the process, if you host it somewhere other than your own computer.",
     },
   ]
 ---
 
-# Make a Telegram bot in Node.js with Telegraf, step by step
+<script setup>
+import BotStarter from "../.vitepress/components/BotStarter.vue";
+</script>
 
-<p class="post-meta">By <a href="https://halit.org">Halit Sever</a> · <time datetime="2026-11-28">28 November 2026</time></p>
+# How to make a Telegram bot: pick a job, copy the code, run it
 
-<p class="lead">A Telegram bot is a program that talks to Telegram's Bot API over HTTPS. You do not need a server framework or a public URL to start: a token from BotFather, Node.js and one library are enough. This guide builds a small bot first, then shows how Advanced Telegram Economy grows the same pattern into a full group game.</p>
+<p class="post-meta">By <a href="https://halit.org">Halit Sever</a> · <time datetime="2026-11-28">28 November 2026</time>, updated <time datetime="2027-01-01">1 January 2027</time></p>
+
+<p class="lead">A Telegram bot is a program that talks to Telegram's Bot API over HTTPS. Get a token from BotFather, copy one of the programs below and start it. You need no public URL and, in the first two languages, no packages.</p>
+
+## Get code that runs
+
+<BotStarter />
+
+Each program was run with Node.js 26, Python 3.9 and Telegraf 4.16 against a local stand-in for the Bot API. It sent commands for other bots, photos without text, edited messages and a "too many requests" answer. Nothing here was sent to a real group, so try the link filter in a test group first.
+
+In Windows PowerShell, set the token with `$env:TELEGRAM_BOT_TOKEN = 'your token'` instead of `export`.
+
+If the program stops with `getMe: Unauthorized`, the token is wrong or was revoked. `Conflict` means that a second copy of the bot is running or a webhook is still set; the [not responding guide](/blog/telegram-bot-not-responding) has the fix for both.
+
+The rest of this page explains the steps and builds the same thing with Telegraf, up to the structure of a full group game.
 
 ## What you need
 
-- **Node.js and npm.** This project's CI and Docker image use Node.js 22.
+- **Node.js or Python 3.** The steps below use Node.js and npm. This project's CI and Docker image use Node.js 22.
 - **A Telegram account** to talk to [@BotFather](https://t.me/BotFather).
 - **A bot token.** BotFather gives you one when you create the bot. The [token guide](/blog/telegram-bot-token) walks through every prompt.
 
@@ -139,6 +164,14 @@ Not to start. With long polling the bot asks Telegram for new messages, so it ru
 ### Which Node.js library should I use?
 
 This guide uses Telegraf, the library Advanced Telegram Economy is built on (version 4.16). It wraps every Bot API method and adds commands, sessions and scenes. You can also call the HTTPS API directly with fetch.
+
+### Can I make a Telegram bot in Python?
+
+Yes. Choose Python in the code builder on this page. The program uses only what comes with Python 3, so there is nothing to install. Libraries such as python-telegram-bot help once the bot grows.
+
+### How do I keep a Telegram bot running?
+
+Run it on a machine that stays on, such as a small server, and let systemd or Docker start it again after a crash or a reboot. When the program stops, the bot stops answering. Telegram keeps waiting updates for up to 24 hours.
 
 ### Is it free to make a Telegram bot?
 

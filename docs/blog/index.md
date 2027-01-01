@@ -8,9 +8,9 @@ description: "Telegram bot guides for Node.js: tokens, commands, chat IDs, anti-
 
 <p class="lead">Practical notes on building and running Telegram bots with Node.js. Each post is checked against Telegram's own documentation and uses the source of Advanced Telegram Economy, a self-hosted Telegraf bot, as the worked example.</p>
 
-## [Make a Telegram bot in Node.js with Telegraf, step by step](/blog/how-to-make-a-telegram-bot)
+## [How to make a Telegram bot: pick a job, copy the code, run it](/blog/how-to-make-a-telegram-bot)
 
-Make a Telegram bot with Node.js and Telegraf: get a token from BotFather, answer commands, store data in SQLite, then run it in a group. Real code included.
+Pick Node.js or Python and what your Telegram bot should do, then copy a bot that runs. Commands, auto-replies, notifications or link removal, without packages.
 
 ## [Get a Telegram bot token from BotFather and keep it safe](/blog/telegram-bot-token)
 

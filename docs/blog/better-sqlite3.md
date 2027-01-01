@@ -108,5 +108,5 @@ Yes, but an addon built for one Node.js version does not load in another. After 
 
 - [Why SQLite says database is locked, and how WAL and timeouts help](/blog/sqlite-database-is-locked)
 - [Nodemon for a Telegram bot: restarts, crashes and node --watch](/blog/nodemon)
-- [Make a Telegram bot in Node.js with Telegraf, step by step](/blog/how-to-make-a-telegram-bot)
+- [How to make a Telegram bot: pick a job, copy the code, run it](/blog/how-to-make-a-telegram-bot)
 - [All posts](/blog/)

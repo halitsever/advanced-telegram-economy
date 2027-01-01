@@ -13,7 +13,7 @@ Run it from a clone with `npm install`, then `TELEGRAM_BOT_TOKEN=... LANG=en npm
 
 ## Blog
 
-- [Make a Telegram bot in Node.js with Telegraf, step by step](https://projects.halit.org/advanced-telegram-economy/blog/how-to-make-a-telegram-bot.html): Make a Telegram bot with Node.js and Telegraf: get a token from BotFather, answer commands, store data in SQLite, then run it in a group. Real code included.
+- [How to make a Telegram bot: pick a job, copy the code, run it](https://projects.halit.org/advanced-telegram-economy/blog/how-to-make-a-telegram-bot.html): Pick Node.js or Python and what your Telegram bot should do, then copy a bot that runs. Commands, auto-replies, notifications or link removal, without packages.
 - [Get a Telegram bot token from BotFather and keep it safe](https://projects.halit.org/advanced-telegram-economy/blog/telegram-bot-token.html): Get a Telegram bot token from BotFather with /newbot, test it with getMe, keep it out of git with an env variable, and replace it with /token if it leaks.
 - [Why a Telegram bot does not respond, and how to fix it](https://projects.halit.org/advanced-telegram-economy/blog/telegram-bot-not-responding.html): Telegram bot not responding? Check the token, a second running copy, the webhook, privacy mode in groups, admin rights and the command language. With fixes.
 - [Telegram Bot API sendMessage, explained with Node.js examples](https://projects.halit.org/advanced-telegram-economy/blog/telegram-bot-api-sendmessage.html): The Telegram Bot API sendMessage method in Node.js: ctx.reply vs telegram.sendMessage, parse modes, MarkdownV2 escaping, replies, topics and editing messages.

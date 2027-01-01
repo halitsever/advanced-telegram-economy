@@ -105,7 +105,7 @@ The incoming message has a reply_to_message field. In Telegraf it is ctx.message
 
 ## Related posts
 
-- [Make a Telegram bot in Node.js with Telegraf, step by step](/blog/how-to-make-a-telegram-bot)
+- [How to make a Telegram bot: pick a job, copy the code, run it](/blog/how-to-make-a-telegram-bot)
 - [Get a Telegram bot token from BotFather and keep it safe](/blog/telegram-bot-token)
 - [Telegram bots: webhook or long polling?](/blog/telegram-bot-webhook-vs-polling)
 - [Finding a Telegram chat ID for private chats, groups and channels](/blog/telegram-chat-id)
