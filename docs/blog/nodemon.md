@@ -117,7 +117,7 @@ Not always. Node.js has a stable --watch flag since version 22 that restarts on 
 
 ## Related posts
 
-- [Make a Telegram bot in Node.js with Telegraf, step by step](/blog/how-to-make-a-telegram-bot)
+- [How to make a Telegram bot: pick a job, copy the code, run it](/blog/how-to-make-a-telegram-bot)
 - [Using better-sqlite3 in a Node.js bot, and fixing its install errors](/blog/better-sqlite3)
 - [Why a Telegram bot does not respond, and how to fix it](/blog/telegram-bot-not-responding)
 - [All posts](/blog/)

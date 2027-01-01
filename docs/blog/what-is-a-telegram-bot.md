@@ -78,7 +78,7 @@ Creating a bot and using the Bot API is free. The owner pays only for hosting th
 
 ## Related posts
 
-- [Make a Telegram bot in Node.js with Telegraf, step by step](/blog/how-to-make-a-telegram-bot)
+- [How to make a Telegram bot: pick a job, copy the code, run it](/blog/how-to-make-a-telegram-bot)
 - [Get a Telegram bot token from BotFather and keep it safe](/blog/telegram-bot-token)
 - [How a Telegram game bot runs an economy inside a group](/blog/telegram-game-bot)
 - [All posts](/blog/)
