@@ -54,7 +54,7 @@ What nodemon does and how to use it: npm run dev, watched extensions, ignore rul
 
 ## [Finding a Telegram chat ID for private chats, groups and channels](/blog/telegram-chat-id)
 
-Find a Telegram chat ID with getUpdates or a bot: private chats, groups, supergroups and channels, why group IDs are negative, and using @username.
+Paste a message link, a number or the getUpdates answer and get the chat ID your bot needs. Works for private chats, groups, supergroups, channels and topics.
 
 ## [Telegram bot commands: rules, the / menu and per-language lists](/blog/telegram-bot-commands)
 
