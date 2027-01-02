@@ -46,7 +46,7 @@ better-sqlite3 for Node.js: install, prepare and run, WAL mode, TypeORM's better
 
 ## [Why SQLite says database is locked, and how WAL and timeouts help](/blog/sqlite-database-is-locked)
 
-Fix SQLite database is locked (SQLITE_BUSY) in Node.js: what holds the lock, busy timeouts, WAL mode, short transactions and one writer per file.
+Fix SQLite database is locked in Python, Django, Node.js and PHP. Pick your case, copy the code, and see why a longer timeout alone often does not help.
 
 ## [Nodemon for a Telegram bot: restarts, crashes and node --watch](/blog/nodemon)
 
